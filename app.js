@@ -1,19 +1,19 @@
 const risks = [
-  "Immunitetning pasayishi",
-  "Yosh omili (0–5 yosh)",
-  "Sovuq ob-havo va namlik",
-  "Bog‘cha yoki maktabga borish",
-  "Havoning ifloslanishi",
-  "Tibbiy madaniyatning pastligi",
-  "Rejimga rioya qilmaslik",
-  "Ota-onaning zararli odatlari",
-  "Surunkali nafas yo‘llari kasalliklari",
-  "Allergik holatlar",
-  "Suv-issiqlik rejimining buzilishi",
-  "Vaksinatsiyaning yo‘qligi yoki kechikishi",
-  "Ijtimoiy-iqtisodiy sharoitlar yomonligi",
-  "Noqulay turmush sharoiti",
-  "Genetik moyillik"
+  "Immunitetning pasayishi. Sog‘lom ovqatlanmaslik, vitamin etishmovchiligi, surunkali kasalliklar oqibatida immun tizim susaygan  ",
+  "Yosh omili (0–5 yoshli bolalar)  Immunitet to‘liq shakllanmagan bo‘ladi, shu sabab yosh bolalar xavf guruhida  ",
+  "Sovuq ob-havo va namlik. Mavsumiy o‘zgarishlar, sovuq va nam muhit viruslarni faollashtiradi.",
+  "Bolalar maktabgacha ta’lim muassasasi yoki maktabga borish (ijtimoiy  muhit)– Virus yuqishi xavfi jamoaviy muhitda ancha yuqori.",
+  "Havoning ifloslanishi (aerozollar, tutun, chang) Turli ximik moddalar nafas yo‘llarining shilliq qavatini zararlab, virusga mos muhit yaratadi.",
+  "Tibbiy madaniyatni pastligi (qo‘l yuvmaslik, og‘iz-burun niqobsiz yurish)– Virus yuqishi imkoni keskin oshadi.",
+  "Rejimga rioya qilmaslik (etarli uyqu, dam olish etishmasligi) Bolaning zaiflashgan organizmi virusga moyil bo‘ladi.",
+  "Ota-onaning zararli odatlari (masalan, uyda chekish) Passiv chekish bolalar nafas tizimiga salbiy ta’sir ko‘rsatadi.",
+  "Surunkali nafas yo‘llari kasalliklari (tonzillit, adenoid, bronxit) Qaytalanuvchi infeksiyalarga moyillikni oshiradi.",
+  "Bolada allergik holatlar (bronxial astma, atopik dermatit) Immun tizimning muvozanati buzilgan bo‘ladi.",
+  "Suv-issiqlik rejimining buzilishi (haddan tashqari sovuq yoki issiq kiyinish) Organizm himoya qobiliyati kamayadi.",
+  "Vaksinatsiyaning yo‘qligi yoki kechiqishi. Gripp va boshqa respirator infeksiyalarga qarshi immunitet yo‘q.",
+  "Ijtimoiy-iqtisodiy sharoitlar yomonligi. Kam ta’minlangan oilalarda parvarish va sog‘liqqa etarli e’tibor bo‘lmasligi.",
+  "Noqulay turmush sharoiti (hammom yo‘q, issiqlik ta’minlanmagan uy va h.) Uy sharoitida viruslar tez tarqalishi mumkin.",
+  "Genetik moyillik va irsiy omillar. Ayrim bolalarda irsiy jihatdan immunitetning zaifligi kuzatilishi mumkin."
 ];
 
 const qDiv = document.getElementById("questions");
