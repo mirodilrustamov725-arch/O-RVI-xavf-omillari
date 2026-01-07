@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>O‘RVI xavf omillarini baholash</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- RO‘YXATGA OLISH -->
+  <div id="register">
+    <h1>📝 Ro‘yxatga olish</h1>
+    <p class="subtitle">Bola haqidagi ma’lumotlarni kiriting</p>
+
+    <label>Familiyasi</label>
+    <input type="text" id="surname" placeholder="Familiya">
+
+    <label>Ismi</label>
+    <input type="text" id="name" placeholder="Ism">
+
+    <label>Sharifi</label>
+    <input type="text" id="fatherName" placeholder="Otasining ismi">
+
+    <label>Yoshi</label>
+    <input type="number" id="age" min="0" max="18">
+
+    <label>Jinsi</label>
+    <select id="gender">
+      <option value="">Tanlang</option>
+      <option>O‘g‘il bola</option>
+      <option>Qiz bola</option>
+    </select>
+
+    <label>Manzili</label>
+    <input type="text" id="address" placeholder="Viloyat, tuman, mahalla">
+
+    <button onclick="startSurvey()">Davom etish</button>
+  </div>
+
+  <!-- SO‘ROVNOMA -->
+  <div id="survey" class="hidden">
+    <h1>⚠️ O‘RVI xavf omillari</h1>
+    <p class="subtitle">Profilaktik baholash</p>
+
+    <form>
+      <div id="questions"></div>
+
+      <button type="button" onclick="calculate()">
+        📊 Natijani hisoblash
+      </button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
